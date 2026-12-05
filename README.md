@@ -95,7 +95,6 @@ Aplikasi akan terbuka secara otomatis di browser pada alamat `http://localhost:8
    - **Tab `📷 Ambil Foto Kamera`:** Aktifkan tombol **Aktifkan Kamera** untuk menyalakan kamera perangkat dan mengambil foto daun teh secara langsung. Kamera otomatis mati saat tombol dinonaktifkan.
 3. **Baca Hasil Analisis:**
    - **Prediksi Utama & Tingkat Keyakinan:** Menampilkan nama kondisi/penyakit terdeteksi beserta persentase keyakinan dan waktu inferensi (`ms`).
-   - **Top-3 Kandidat Kelas:** Menampilkan 3 kelas dengan probabilitas tertinggi.
    - **Distribusi Probabilitas:** Grafik batang dan tabel persentase untuk seluruh 8 kelas.
    - **Informasi & Rekomendasi Penanganan:** Penjelasan penyebab penyakit, ciri visual pada daun, serta langkah penanganan yang disarankan.
 
