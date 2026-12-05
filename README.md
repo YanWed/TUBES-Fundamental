@@ -56,8 +56,8 @@ Penyakit daun pada tanaman teh dapat menurunkan kualitas pucuk serta produktivit
 
 ### 1. Clone Repository
 ```bash
-git clone [https://github.com/USERNAME/NAMA-REPO.git](https://github.com/USERNAME/NAMA-REPO.git)
-cd NAMA-REPO
+git clone https://github.com/YanWed/TUBES-Fundamental.git
+cd TUBES-Fundamental
 ```
 
 ### 2. Buat dan Aktifkan Virtual Environment
