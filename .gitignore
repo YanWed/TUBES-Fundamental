@@ -1,0 +1,10 @@
+.seaSg/
+venv/
+.venv/
+env/
+kaggle/
+dataset_split/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+artifacts/saved_model/
